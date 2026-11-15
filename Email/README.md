@@ -51,9 +51,11 @@ is the authoritative source; the templates link to it. Keep it that way, so a re
 requires touching this file.
 
 Wording also avoids anything that goes stale: the November 2026 launch is phrased as a standing fact
-about which submissions are covered ("submissions entering the review cycle from the 1 November 2026
-deadline onward"), and calls to action are conditional, so the templates read correctly both before
-and long after the launch.
+about which submissions are covered ("All new submissions and Revise and Resubmit revisions must be
+paid for in review tokens before we can proceed with review. Accept and Accept with Revisions
+submissions, and manuscripts submitted before the November 2026 review cycle, do not require
+payment."), and calls to action are conditional ("If yours requires payment, ..."), with the payment
+link placed directly after, so the templates read correctly both before and long after the launch.
 
 ## Related documentation
 
